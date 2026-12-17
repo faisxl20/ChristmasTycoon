@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Tycoon — Taller de Papá Noel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="main()">
+    <div class="app-shell">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">🎄</span>
+                <div>
+                    <h1>Christmas Tycoon</h1>
+                    <p class="subtitle">Gestiona el taller de Papá Noel hasta Nochebuena</p>
+                </div>
+            </div>
+
+            <div class="kpi-strip">
+                <div class="kpi-card">
+                    <span class="kpi-label">🎁 Regalos</span>
+                    <strong id="stat-gifts">0</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">⚡ Producción</span>
+                    <strong id="stat-gps">0,0 /s</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">✨ Espíritu Navideño</span>
+                    <strong id="stat-spirit">0</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">📅 Calendario</span>
+                    <strong id="stat-day">1 de Diciembre</strong>
+                </div>
+            </div>
+
+            <div class="top-actions">
+                <button id="btn-prestige" class="action-btn prestige" disabled title="Disponible al alcanzar 250.000 regalos">
+                    🌟 Nueva Navidad
+                </button>
+                <button id="btn-save" class="action-btn">💾 Guardar</button>
+                <button id="btn-reset" class="action-btn danger">🔄 Reiniciar</button>
+            </div>
+        </header>
+
+        <section class="progress-section">
+            <div class="progress-header">
+                <span>🎯 Meta de Nochebuena</span>
+                <span id="goal-progress-text">0 / 250 K regalos (0,0%)</span>
+            </div>
+            <div class="progress-track">
+                <div id="goal-progress-fill" class="progress-fill"></div>
+            </div>
+        </section>
+
+        <div id="event-banner" class="event-banner hidden" role="button" tabindex="0"></div>
+
+        <main class="main-grid">
+            <section class="workshop-panel">
+                <div class="canvas-wrapper">
+                    <canvas id="workshop-canvas" width="520" height="360" title="Haz clic en el taller para fabricar regalos"></canvas>
+                </div>
+                <button id="btn-craft" class="craft-btn">
+                    🎁 Fabricar Regalo <span id="stat-gpc" class="gpc-pill">+1,0 /clic</span>
+                </button>
+                <p class="hint-text">
+                    Haz clic sobre el taller nevado o pulsa el botón para fabricar regalos.
+                    Invierte en elfos, renos y mejoras mágicas para llegar a la meta antes del 24 de diciembre.
+                </p>
+            </section>
+
+            <section class="management-panel">
+                <nav class="tabs" aria-label="Gestión del taller">
+                    <button id="tab-producers" class="tab-btn active">🏭 Producción</button>
+                    <button id="tab-upgrades" class="tab-btn">✨ Mejoras</button>
+                    <button id="tab-achievements" class="tab-btn">🏅 Logros</button>
+                    <button id="tab-stats" class="tab-btn">📊 Estadísticas</button>
+                </nav>
+
+                <div id="panel-producers" class="tab-panel active">
+                    <div id="producers-list" class="items-list"></div>
+                </div>
+
+                <div id="panel-upgrades" class="tab-panel">
+                    <div id="upgrades-list" class="items-list"></div>
+                </div>
+
+                <div id="panel-achievements" class="tab-panel">
+                    <div id="achievements-list" class="items-list"></div>
+                </div>
+
+                <div id="panel-stats" class="tab-panel">
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span>Regalos totales fabricados</span>
+                            <strong id="detail-total-gifts">0</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Clics realizados</span>
+                            <strong id="detail-total-clicks">0</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Productores contratados</span>
+                            <strong id="detail-producers">0</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Mejoras desbloqueadas</span>
+                            <strong id="detail-upgrades">0 / 8</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Logros conseguidos</span>
+                            <strong id="detail-achievements">0 / 8</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Prestigio (Nueva Navidad)</span>
+                            <strong id="detail-prestige">0 (x1,0)</strong>
+                        </div>
+                    </div>
+                    <p class="tech-note">
+                        Motor desarrollado en <strong>Java (TeaVM)</strong> + generación de catálogo y simulación económica en <strong>Python</strong>, exportado como web estática HTML5.
+                    </p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="js/classes.js"></script>
+</body>
+</html>

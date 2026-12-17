@@ -1,0 +1,189 @@
+{
+  "goal_gifts": 250000.0,
+  "days_campaign": 24,
+  "simulated_clicks_per_second": 2.0,
+  "final_total_gifts": 540130.5,
+  "goal_reached_on_day": 21,
+  "balanced": true,
+  "producers_final": {
+    "elfo": 51,
+    "carpinteria": 37,
+    "envoltorio": 23,
+    "horno": 13,
+    "renos": 2,
+    "fabrica": 0,
+    "trineo": 0
+  },
+  "upgrades_bought": 6,
+  "achievements_unlocked": 7,
+  "daily_snapshots": [
+    {
+      "day": 2,
+      "total_gifts": 69.3,
+      "gps": 1.8,
+      "producers": 3,
+      "upgrades": 0
+    },
+    {
+      "day": 3,
+      "total_gifts": 201.1,
+      "gps": 4.2,
+      "producers": 7,
+      "upgrades": 0
+    },
+    {
+      "day": 4,
+      "total_gifts": 424.2,
+      "gps": 6.0,
+      "producers": 11,
+      "upgrades": 1
+    },
+    {
+      "day": 5,
+      "total_gifts": 725.7,
+      "gps": 8.4,
+      "producers": 14,
+      "upgrades": 1
+    },
+    {
+      "day": 6,
+      "total_gifts": 1199.4,
+      "gps": 17.6,
+      "producers": 18,
+      "upgrades": 1
+    },
+    {
+      "day": 7,
+      "total_gifts": 1969.0,
+      "gps": 30.8,
+      "producers": 23,
+      "upgrades": 1
+    },
+    {
+      "day": 8,
+      "total_gifts": 3260.5,
+      "gps": 56.0,
+      "producers": 28,
+      "upgrades": 2
+    },
+    {
+      "day": 9,
+      "total_gifts": 5009.4,
+      "gps": 67.6,
+      "producers": 33,
+      "upgrades": 2
+    },
+    {
+      "day": 10,
+      "total_gifts": 7123.0,
+      "gps": 82.0,
+      "producers": 38,
+      "upgrades": 2
+    },
+    {
+      "day": 11,
+      "total_gifts": 9674.1,
+      "gps": 106.4,
+      "producers": 42,
+      "upgrades": 2
+    },
+    {
+      "day": 12,
+      "total_gifts": 13081.9,
+      "gps": 134.8,
+      "producers": 47,
+      "upgrades": 2
+    },
+    {
+      "day": 13,
+      "total_gifts": 17957.7,
+      "gps": 244.0,
+      "producers": 51,
+      "upgrades": 3
+    },
+    {
+      "day": 14,
+      "total_gifts": 25362.0,
+      "gps": 298.4,
+      "producers": 57,
+      "upgrades": 3
+    },
+    {
+      "day": 15,
+      "total_gifts": 34124.4,
+      "gps": 344.8,
+      "producers": 63,
+      "upgrades": 3
+    },
+    {
+      "day": 16,
+      "total_gifts": 44026.9,
+      "gps": 381.2,
+      "producers": 68,
+      "upgrades": 3
+    },
+    {
+      "day": 17,
+      "total_gifts": 58105.2,
+      "gps": 651.6,
+      "producers": 72,
+      "upgrades": 4
+    },
+    {
+      "day": 18,
+      "total_gifts": 79214.6,
+      "gps": 944.4,
+      "producers": 79,
+      "upgrades": 4
+    },
+    {
+      "day": 19,
+      "total_gifts": 106356.0,
+      "gps": 1113.3,
+      "producers": 85,
+      "upgrades": 4
+    },
+    {
+      "day": 20,
+      "total_gifts": 143052.8,
+      "gps": 1685.4,
+      "producers": 91,
+      "upgrades": 5
+    },
+    {
+      "day": 21,
+      "total_gifts": 196406.4,
+      "gps": 2056.2,
+      "producers": 100,
+      "upgrades": 5
+    },
+    {
+      "day": 22,
+      "total_gifts": 258421.5,
+      "gps": 2505.3,
+      "producers": 107,
+      "upgrades": 5
+    },
+    {
+      "day": 23,
+      "total_gifts": 333020.7,
+      "gps": 2699.4,
+      "producers": 112,
+      "upgrades": 6
+    },
+    {
+      "day": 24,
+      "total_gifts": 423370.7,
+      "gps": 3410.7,
+      "producers": 119,
+      "upgrades": 6
+    },
+    {
+      "day": 24,
+      "total_gifts": 540130.5,
+      "gps": 4170.3,
+      "producers": 126,
+      "upgrades": 6
+    }
+  ]
+}
